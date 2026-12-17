@@ -137,7 +137,7 @@
     "loadError": "Failed to load events",
     "categories": {
       "meeting": "Meeting",
-      "seminar": "Seminar",
+      "seminar": "Education",
       "cultural": "Cultural",
       "ceremony": "Ceremony",
       "sports": "Sports"
@@ -169,7 +169,7 @@
       "seminars": "Seminars",
       "communityService": "Community Service",
       "meeting": "Meeting",
-      "seminar": "Seminar",
+      "seminar": "Education",
       "cultural": "Cultural",
       "ceremony": "Ceremony"
     },

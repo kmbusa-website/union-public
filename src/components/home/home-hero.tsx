@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
-import { CalendarDays, GraduationCap, Handshake, Medal, BarChart3, Users } from "lucide-react";
+import { CalendarDays, GraduationCap, Handshake, Medal, Users } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { HERO_BANNER_IMAGE, LOGO_PATH, ORG_SHORT, STATS } from "@/lib/brand";
 
@@ -87,10 +87,6 @@ export function HomeHero() {
               <Link href="/contact" className="home-hero-btn-join home-hero-action-btn">
                 <Handshake className="h-4 w-4" />
                 {t("joinUs")}
-              </Link>
-              <Link href="/results" className="kit-btn-primary home-hero-action-btn">
-                <BarChart3 className="h-4 w-4" />
-                {t("viewResults")}
               </Link>
             </div>
           </div>

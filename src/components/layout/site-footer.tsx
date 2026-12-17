@@ -4,7 +4,6 @@ import Image from "next/image";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { FooterNewsletter } from "@/components/layout/footer-newsletter";
 import { SocialIcon } from "@/components/ui/social-icon";
 import { CONTACT, FOOTER_SOCIAL, LOGO_PATH } from "@/lib/brand";
 
@@ -17,9 +16,10 @@ const quickLinks = [
 ] as const;
 
 const resourceLinks = [
-  { href: "/results", labelKey: "results", ns: "nav" },
-  { href: "/gallery", labelKey: "gallery", ns: "nav" },
   { href: "/events", labelKey: "events", ns: "nav" },
+  { href: "/pastpapers", labelKey: "pastpapers", ns: "nav" },
+  { href: "/gallery", labelKey: "gallery", ns: "nav" },
+  { href: "/results", labelKey: "results", ns: "nav" },
 ] as const;
 
 function FooterHeading({ children }: { children: React.ReactNode }) {
@@ -42,8 +42,8 @@ export function SiteFooter() {
       <div className="h-1 w-full bg-(--gold)" />
 
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
-          <div className="lg:col-span-4">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.3fr] lg:gap-12">
+          <div>
             <div className="flex items-start gap-3">
               <Image
                 src={LOGO_PATH}
@@ -76,7 +76,7 @@ export function SiteFooter() {
             </div>
           </div>
 
-          <div className="lg:col-span-2">
+          <div>
             <FooterHeading>{t("quickLinks")}</FooterHeading>
             <ul className="mt-4 space-y-2.5">
               {quickLinks.map((link) => (
@@ -93,7 +93,7 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          <div className="lg:col-span-2">
+          <div>
             <FooterHeading>{t("resources")}</FooterHeading>
             <ul className="mt-4 space-y-2.5">
               {resourceLinks.map((link) => (
@@ -110,7 +110,7 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          <div className="lg:col-span-2">
+          <div>
             <FooterHeading>{t("contactUs")}</FooterHeading>
             <ul className="mt-4 space-y-3 text-sm">
               <li className="flex gap-3">
@@ -135,9 +135,6 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          <div className="sm:col-span-2 lg:col-span-2">
-            <FooterNewsletter />
-          </div>
         </div>
       </div>
 

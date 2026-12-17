@@ -138,7 +138,7 @@
     "loadError": "நிகழ்வுகளை ஏற்ற முடியவில்லை.",
     "categories": {
       "meeting": "கூட்டம்",
-      "seminar": "கருத்தரங்கு",
+      "seminar": "கல்வி",
       "cultural": "கலாச்சாரம்",
       "ceremony": "விழா",
       "sports": "விளையாட்டு"
@@ -170,7 +170,7 @@
       "seminars": "கருத்தரங்குகள்",
       "communityService": "சமூக சேவை",
       "meeting": "கூட்டம்",
-      "seminar": "கருத்தரங்கு",
+      "seminar": "கல்வி",
       "cultural": "கலாச்சார",
       "ceremony": "விழா"
     },

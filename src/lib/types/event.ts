@@ -14,7 +14,7 @@ export interface UnionEvent {
 
 export const CATEGORY_LABELS: Record<EventCategory, string> = {
   meeting: "Meeting",
-  seminar: "Seminar",
+  seminar: "Education",
   cultural: "Cultural",
   ceremony: "Ceremony",
   sports: "Sports",

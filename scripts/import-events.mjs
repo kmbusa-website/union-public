@@ -28,6 +28,7 @@ const EVENT_FOLDER_ALIASES = {
   "course-seminar-2026": ["course selection 2026"],
   "ol-seminar-2024": ["Ezhumin OL Seminar 2024"],
   "ol-seminar-2025": ["Ezhumin OL Seminar 2025"],
+  "ol-seminar-2026": ["Ezhumin OL Seminar 2026"],
   "pongal-2025": ["mathuram pongal 2025"],
   "pongal-2026": ["mathuram pongal 2026"],
   "cricket-2026": ["annual cricket friendship match 2026", "Annual Cricket Friendship Match 2026"],
